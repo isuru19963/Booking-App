@@ -1,0 +1,90 @@
+[
+  {
+    "id": "svc-1",
+    "name": "Signature Haircut",
+    "categoryId": "hair",
+    "durationMin": 45,
+    "price": 65,
+    "description": "A tailored cut with consultation, wash, and styled finish.",
+    "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&q=80&auto=format&fit=crop",
+    "rating": 4.9,
+    "included": ["Consultation", "Shampoo & conditioning", "Precision cut", "Blow-dry styling"]
+  },
+  {
+    "id": "svc-2",
+    "name": "Deep Tissue Massage",
+    "categoryId": "spa",
+    "durationMin": 60,
+    "price": 95,
+    "description": "Therapeutic massage targeting muscle tension and stress relief.",
+    "image": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&q=80&auto=format&fit=crop",
+    "rating": 4.8,
+    "included": ["Aromatherapy oil", "Hot towel treatment", "Full-body focus areas", "Relaxation time"]
+  },
+  {
+    "id": "svc-3",
+    "name": "Glow Facial",
+    "categoryId": "spa",
+    "durationMin": 50,
+    "price": 85,
+    "description": "Hydrating facial for brighter, smoother skin.",
+    "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800&q=80&auto=format&fit=crop",
+    "rating": 4.7,
+    "included": ["Skin analysis", "Double cleanse", "Exfoliation mask", "Moisturizer & SPF"]
+  },
+  {
+    "id": "svc-4",
+    "name": "Classic Manicure",
+    "categoryId": "nails",
+    "durationMin": 35,
+    "price": 40,
+    "description": "Nail shaping, cuticle care, and polish of your choice.",
+    "image": "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800&q=80&auto=format&fit=crop",
+    "rating": 4.6,
+    "included": ["Nail shaping", "Cuticle care", "Hand massage", "Polish application"]
+  },
+  {
+    "id": "svc-5",
+    "name": "Gel Nail Set",
+    "categoryId": "nails",
+    "durationMin": 55,
+    "price": 58,
+    "description": "Long-lasting gel polish with durable shine.",
+    "image": "https://images.unsplash.com/photo-1632345031435-8727f6897d53?w=800&q=80&auto=format&fit=crop",
+    "rating": 4.8,
+    "included": ["Prep & buff", "Gel base coat", "Color application", "UV cure & top coat"]
+  },
+  {
+    "id": "svc-6",
+    "name": "Wellness Consultation",
+    "categoryId": "wellness",
+    "durationMin": 30,
+    "price": 50,
+    "description": "One-on-one session to discuss goals and personalized care plans.",
+    "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&q=80&auto=format&fit=crop",
+    "rating": 4.9,
+    "included": ["Health questionnaire", "Lifestyle review", "Personalized recommendations", "Follow-up notes"]
+  },
+  {
+    "id": "svc-7",
+    "name": "Scalp Treatment",
+    "categoryId": "hair",
+    "durationMin": 40,
+    "price": 55,
+    "description": "Revitalizing treatment for healthier scalp and hair.",
+    "image": "https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=800&q=80&auto=format&fit=crop",
+    "rating": 4.7,
+    "included": ["Scalp analysis", "Detox scrub", "Nourishing mask", "Scalp massage"]
+  },
+  {
+    "id": "svc-8",
+    "name": "Aromatherapy Session",
+    "categoryId": "wellness",
+    "durationMin": 45,
+    "price": 70,
+    "description": "Guided relaxation using essential oils and breathing techniques.",
+    "image": "https://images.unsplash.com/photo-1519415387722-a1c3bbef716c?w=800&q=80&auto=format&fit=crop",
+    "rating": 4.8,
+    "included": ["Blend selection", "Guided breathing", "Relaxation techniques", "Take-home tips"]
+  }
+]

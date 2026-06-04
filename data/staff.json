@@ -1,0 +1,42 @@
+[
+  {
+    "id": "staff-1",
+    "name": "Maya Chen",
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&q=80",
+    "rating": 4.9,
+    "specialty": "Hair & Scalp",
+    "serviceIds": ["svc-1", "svc-7"]
+  },
+  {
+    "id": "staff-2",
+    "name": "James Rivera",
+    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80",
+    "rating": 4.8,
+    "specialty": "Massage & Spa",
+    "serviceIds": ["svc-2", "svc-3"]
+  },
+  {
+    "id": "staff-3",
+    "name": "Sofia Patel",
+    "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&q=80",
+    "rating": 4.9,
+    "specialty": "Nails & Beauty",
+    "serviceIds": ["svc-4", "svc-5"]
+  },
+  {
+    "id": "staff-4",
+    "name": "Dr. Alex Kim",
+    "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&q=80",
+    "rating": 5.0,
+    "specialty": "Wellness & Consultation",
+    "serviceIds": ["svc-6", "svc-8"]
+  },
+  {
+    "id": "staff-5",
+    "name": "Elena Brooks",
+    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=400&q=80",
+    "rating": 4.7,
+    "specialty": "Facials & Skin",
+    "serviceIds": ["svc-3", "svc-2"]
+  }
+]
